@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Northline Market</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Northline Market home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>Northline Market</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#featured">Featured</a>
+        <a href="#cart">Cart</a>
+      </nav>
+      <button class="cart-toggle" type="button" aria-label="View cart">
+        <span aria-hidden="true">Cart</span>
+        <span id="cartCount" class="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-content">
+          <p class="eyebrow">Curated essentials</p>
+          <h1 id="heroTitle">Shop practical goods for everyday work and travel.</h1>
+          <p class="hero-copy">Durable bags, desk tools, drinkware, and audio gear selected for clean design and reliable use.</p>
+          <a class="primary-action" href="#catalog">Browse catalog</a>
+        </div>
+        <div class="hero-media" aria-label="Featured product arrangement">
+          <div class="product-scene">
+            <div class="scene-item backpack"></div>
+            <div class="scene-item bottle"></div>
+            <div class="scene-item notebook"></div>
+            <div class="scene-item headphones"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="summary-band" aria-label="Store highlights">
+        <article>
+          <strong>Free shipping</strong>
+          <span>On orders over $75</span>
+        </article>
+        <article>
+          <strong>30-day returns</strong>
+          <span>Simple prepaid returns</span>
+        </article>
+        <article>
+          <strong>Secure checkout</strong>
+          <span>Demo checkout flow</span>
+        </article>
+      </section>
+
+      <section id="catalog" class="catalog-section" aria-labelledby="catalogTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Catalog</p>
+            <h2 id="catalogTitle">Featured products</h2>
+          </div>
+          <label class="filter-control">
+            <span>Category</span>
+            <select id="categoryFilter">
+              <option value="all">All</option>
+              <option value="carry">Carry</option>
+              <option value="desk">Desk</option>
+              <option value="travel">Travel</option>
+              <option value="audio">Audio</option>
+            </select>
+          </label>
+        </div>
+        <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <aside id="cart" class="cart-panel" aria-labelledby="cartTitle">
+      <div class="cart-header">
+        <h2 id="cartTitle">Cart</h2>
+        <button id="closeCart" class="icon-button" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">$0.00</strong>
+        </div>
+        <button id="checkoutButton" class="checkout-button" type="button">Checkout</button>
+        <p id="checkoutMessage" class="checkout-message" role="status"></p>
+      </div>
+    </aside>
+    <div id="cartBackdrop" class="cart-backdrop" hidden></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
